@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "randomstarter",
+  "version": "${version}",
+  "name": "Random Starter",
+  "description": "Every new player gets a random Cobblemon partner on first join. Replaces Cobblemon's starter selection screen, so no Cobblemon config changes are needed. Works on NeoForge through Sinytra Connector.",
+  "authors": [],
+  "license": "Apache-2.0",
+  "icon": "assets/randomstarter/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["net.randomstarter.RandomStarter"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "cobblemon": ">=1.8.0"
+  }
+}
